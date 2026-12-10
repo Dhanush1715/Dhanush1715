@@ -2,7 +2,7 @@
 
 ![Dhanush — Flutter, Python and Local AI](assets/banner.svg)
 
-[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Developer;Builder;AI+Enthusiast)](https://github.com/Dhanush1715)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Python+Developer;AI+Enthusiast)](https://github.com/Dhanush1715)
 
 **Building practical applications and exploring intelligent software systems.**
 
@@ -101,6 +101,18 @@ The repository currently provides a project PDF. Additional technical implementa
 
 ---
 
+## Contribution Activity
+
+<div align="center">
+
+![GitHub streak](https://streak-stats.demolab.com?user=Dhanush1715&theme=dark&background=05070B&ring=00BFFF&fire=00E5FF&currStreakLabel=00BFFF)
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1715&bg_color=05070B&color=00BFFF&line=00E5FF&point=FFFFFF&area=true&hide_border=true)
+
+</div>
+
+---
+
 ## Connect
 
 I'm interested in software development, application design, and practical AI projects.
@@ -113,6 +125,6 @@ I'm interested in software development, application design, and practical AI pro
 
 <div align="center">
 
-**BUILD • LEARN • IMPROVE**
+![Build • Learn • Improve](assets/footer.svg)
 
 </div>
