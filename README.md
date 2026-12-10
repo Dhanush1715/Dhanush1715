@@ -1,16 +1,118 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Dhanush1715/Dhanush1715** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# DHANUSH
 
-Here are some ideas to get you started:
+### FLUTTER • PYTHON • LOCAL AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Building practical applications and exploring intelligent software systems.**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Dhanush1715-0B1730?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715)
+[![Instagram](https://img.shields.io/badge/Instagram-dhanush.legacy__-00BFFF?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhanush.legacy_/)
+
+</div>
+
+---
+
+## About Me
+
+I'm Dhanush, a developer building applications with Flutter and Python.
+
+My publicly available work includes a Flutter application connected to a Python FastAPI backend, SQLite storage, and a locally hosted AI model through Ollama.
+
+I'm interested in developing practical software, improving user experiences, and learning through hands-on projects.
+
+### Current Focus
+
+- Flutter application development
+- Python API development
+- Local AI integration
+- Application interfaces and user experience
+- Building and documenting software projects
+
+---
+
+## Technical Stack
+
+### Languages
+
+![Dart](https://img.shields.io/badge/Dart-0B1730?style=for-the-badge&logo=dart&logoColor=00BFFF)
+![Python](https://img.shields.io/badge/Python-0B1730?style=for-the-badge&logo=python&logoColor=00BFFF)
+
+### Frameworks & Tools
+
+![Flutter](https://img.shields.io/badge/Flutter-0B1730?style=for-the-badge&logo=flutter&logoColor=00BFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B1730?style=for-the-badge&logo=fastapi&logoColor=00BFFF)
+![SQLite](https://img.shields.io/badge/SQLite-0B1730?style=for-the-badge&logo=sqlite&logoColor=00BFFF)
+
+### Technologies Used in My Projects
+
+- REST-style HTTP APIs
+- Ollama and locally hosted language models
+- Flutter Material Design
+- SQLite-based conversation storage
+- Flutter-to-Python backend integration
+
+---
+
+## Featured Projects
+
+### SYSTEM AI
+
+**Flutter Productivity App with Local AI Integration**
+
+A Flutter application with an AI chat interface, task and goal management screens, and a Python backend.
+
+**Technologies:** Flutter, Dart, Python, FastAPI, SQLite, Ollama
+
+**Implemented components:**
+
+- AI chat interface
+- Task and goal management screens
+- Conversation-history functionality
+- SQLite-backed memory storage
+- Local AI model integration
+- Dark-themed application interface
+
+[Explore SYSTEM AI](https://github.com/Dhanush1715/system-ai)
+
+---
+
+### Garage Management System
+
+**Project Documentation**
+
+A repository containing Garage Management System project documentation.
+
+The repository currently provides a project PDF. Additional technical implementation details are awaiting documentation.
+
+[View Repository](https://github.com/Dhanush1715/Garage-management-system-)
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhanush1715&show_icons=true&theme=transparent&title_color=00BFFF&text_color=FFFFFF&icon_color=00E5FF&border_color=183153&bg_color=05070B)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush1715&layout=compact&theme=transparent&title_color=00BFFF&text_color=FFFFFF&border_color=183153&bg_color=05070B)
+
+</div>
+
+---
+
+## Connect
+
+I'm interested in software development, application design, and practical AI projects.
+
+**GitHub:** [Dhanush1715](https://github.com/Dhanush1715)
+
+**Instagram:** [@dhanush.legacy_](https://www.instagram.com/dhanush.legacy_/)
+
+---
+
+<div align="center">
+
+**BUILD • LEARN • IMPROVE**
+
+</div>
