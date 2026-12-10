@@ -1,8 +1,8 @@
 <div align="center">
 
-# DHANUSH
+![Dhanush — Flutter, Python and Local AI](assets/banner.svg)
 
-### FLUTTER • PYTHON • LOCAL AI
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Developer;Builder;AI+Enthusiast)](https://github.com/Dhanush1715)
 
 **Building practical applications and exploring intelligent software systems.**
 
@@ -73,7 +73,7 @@ A Flutter application with an AI chat interface, task and goal management screen
 - Local AI model integration
 - Dark-themed application interface
 
-[Explore SYSTEM AI](https://github.com/Dhanush1715/system-ai)
+[![SYSTEM AI](https://img.shields.io/badge/EXPLORE-SYSTEM_AI-00BFFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/system-ai)
 
 ---
 
@@ -85,7 +85,7 @@ A repository containing Garage Management System project documentation.
 
 The repository currently provides a project PDF. Additional technical implementation details are awaiting documentation.
 
-[View Repository](https://github.com/Dhanush1715/Garage-management-system-)
+[![Garage Management System](https://img.shields.io/badge/VIEW-GARAGE_MANAGEMENT-0B1730?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/Garage-management-system-)
 
 ---
 
