@@ -22,7 +22,7 @@ jobs:
         with:
           github_user_name: Dhanush1715
           outputs: |
-            dist/github-snake.svg?color_snake=%2300e5ff&color_dots=%230b1730,%23183355,%230075a8,%2300bfff,%2300e5ff
+            dist/github-snake.svg?color_snake=%2322D3EE&color_dots=%23111827,%2343356B,%236D28D9,%238B5CF6,%2322D3EE
       - name: Publish animation
         env:
           GH_TOKEN: ${{ github.token }}
