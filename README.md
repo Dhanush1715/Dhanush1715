@@ -2,12 +2,12 @@
 
 ![Dhanush — Flutter, Python and Local AI](assets/banner.svg)
 
-[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=00BFFF&center=true&vCenter=true&width=600&lines=Flutter+Developer;Python+Developer;AI+Enthusiast)](https://github.com/Dhanush1715)
+[![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&lines=Flutter+Developer;Python+Developer;AI+Enthusiast)](https://github.com/Dhanush1715)
 
 **Building practical applications and exploring intelligent software systems.**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dhanush1715-0B1730?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715)
-[![Instagram](https://img.shields.io/badge/Instagram-dhanush.legacy__-00BFFF?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhanush.legacy_/)
+[![GitHub](https://img.shields.io/badge/GitHub-Dhanush1715-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715)
+[![Instagram](https://img.shields.io/badge/Instagram-dhanush.legacy__-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhanush.legacy_/)
 
 </div>
 
@@ -35,14 +35,14 @@ I'm interested in developing practical software, improving user experiences, and
 
 ### Languages
 
-![Dart](https://img.shields.io/badge/Dart-0B1730?style=for-the-badge&logo=dart&logoColor=00BFFF)
-![Python](https://img.shields.io/badge/Python-0B1730?style=for-the-badge&logo=python&logoColor=00BFFF)
+![Dart](https://img.shields.io/badge/Dart-111827?style=for-the-badge&logo=dart&logoColor=8B5CF6)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python&logoColor=8B5CF6)
 
 ### Frameworks & Tools
 
-![Flutter](https://img.shields.io/badge/Flutter-0B1730?style=for-the-badge&logo=flutter&logoColor=00BFFF)
-![FastAPI](https://img.shields.io/badge/FastAPI-0B1730?style=for-the-badge&logo=fastapi&logoColor=00BFFF)
-![SQLite](https://img.shields.io/badge/SQLite-0B1730?style=for-the-badge&logo=sqlite&logoColor=00BFFF)
+![Flutter](https://img.shields.io/badge/Flutter-111827?style=for-the-badge&logo=flutter&logoColor=8B5CF6)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi&logoColor=8B5CF6)
+![SQLite](https://img.shields.io/badge/SQLite-111827?style=for-the-badge&logo=sqlite&logoColor=8B5CF6)
 
 ### Technologies Used in My Projects
 
@@ -73,7 +73,7 @@ A Flutter application with an AI chat interface, task and goal management screen
 - Local AI model integration
 - Dark-themed application interface
 
-[![SYSTEM AI](https://img.shields.io/badge/EXPLORE-SYSTEM_AI-00BFFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/system-ai)
+[![SYSTEM AI](https://img.shields.io/badge/EXPLORE-SYSTEM_AI-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/system-ai)
 
 ---
 
@@ -85,7 +85,7 @@ A repository containing Garage Management System project documentation.
 
 The repository currently provides a project PDF. Additional technical implementation details are awaiting documentation.
 
-[![Garage Management System](https://img.shields.io/badge/VIEW-GARAGE_MANAGEMENT-0B1730?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/Garage-management-system-)
+[![Garage Management System](https://img.shields.io/badge/VIEW-GARAGE_MANAGEMENT-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715/Garage-management-system-)
 
 ---
 
@@ -93,9 +93,9 @@ The repository currently provides a project PDF. Additional technical implementa
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhanush1715&show_icons=true&theme=transparent&title_color=00BFFF&text_color=FFFFFF&icon_color=00E5FF&border_color=183153&bg_color=05070B)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Dhanush1715&show_icons=true&theme=transparent&title_color=8B5CF6&text_color=F8FAFC&icon_color=22D3EE&border_color=43356B&bg_color=080A12)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush1715&layout=compact&theme=transparent&title_color=00BFFF&text_color=FFFFFF&border_color=183153&bg_color=05070B)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dhanush1715&layout=compact&theme=transparent&title_color=8B5CF6&text_color=F8FAFC&border_color=43356B&bg_color=080A12)
 
 </div>
 
@@ -105,9 +105,9 @@ The repository currently provides a project PDF. Additional technical implementa
 
 <div align="center">
 
-![GitHub streak](https://streak-stats.demolab.com?user=Dhanush1715&theme=dark&background=05070B&ring=00BFFF&fire=00E5FF&currStreakLabel=00BFFF)
+![GitHub streak](https://streak-stats.demolab.com?user=Dhanush1715&theme=dark&background=080A12&ring=8B5CF6&fire=22D3EE&currStreakLabel=8B5CF6)
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1715&bg_color=05070B&color=00BFFF&line=00E5FF&point=FFFFFF&area=true&hide_border=true)
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Dhanush1715&bg_color=080A12&color=8B5CF6&line=22D3EE&point=F8FAFC&area=true&hide_border=true)
 
 </div>
 
