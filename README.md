@@ -113,6 +113,16 @@ The repository currently provides a project PDF. Additional technical implementa
 
 ---
 
+## Contribution Snake
+
+<div align="center">
+
+![Animated contribution snake](https://raw.githubusercontent.com/Dhanush1715/Dhanush1715/output/github-snake.svg)
+
+</div>
+
+---
+
 ## Connect
 
 I'm interested in software development, application design, and practical AI projects.
