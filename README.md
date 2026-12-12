@@ -57,6 +57,22 @@ I'm interested in developing practical software, improving user experiences, and
 
 ## Featured Projects
 
+### ECHO TRAP
+
+**2D Survival Game · v0.1.0 Prototype · In Active Development**
+
+Can you survive your own moves? Collect crystals in a 45-second arena challenge while shadows replay your previous movements every eight seconds.
+
+**Technologies:** HTML5 Canvas, JavaScript, CSS, Web Audio API
+
+- Movement recording and replay with up to three active shadows
+- Dash protection, crystal collection and local personal best
+- Pixel-art visuals and desktop/mobile controls
+
+**Status:** Browser prototype available; public demo deployment and Android build verification pending.
+
+---
+
 ### SYSTEM AI
 
 **Flutter Productivity App with Local AI Integration**
