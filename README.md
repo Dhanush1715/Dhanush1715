@@ -8,6 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Dhanush1715-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dhanush1715)
 [![Instagram](https://img.shields.io/badge/Instagram-dhanush.legacy__-8B5CF6?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/dhanush.legacy_/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20my%20work-FF4328?style=for-the-badge&logo=vercel&logoColor=white)](https://dhanush1715-portfolio.dhanush-9785.chatgpt.site)
 
 </div>
 
