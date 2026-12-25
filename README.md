@@ -69,7 +69,11 @@ Can you survive your own moves? Collect crystals in a 45-second arena challenge 
 - Dash protection, crystal collection and local personal best
 - Pixel-art visuals and desktop/mobile controls
 
-**Status:** Browser prototype available; public demo deployment and Android build verification pending.
+**Status:** Browser prototype published in my portfolio. Android build verification is pending.
+
+[![Play ECHO TRAP](https://img.shields.io/badge/PLAY-ECHO_TRAP-8B5CF6?style=for-the-badge&logo=html5&logoColor=white)](https://dhanush1715-portfolio.dhanush-9785.chatgpt.site)
+
+Open the portfolio's **Work** section and select **Play Now** to launch the game.
 
 ---
 
